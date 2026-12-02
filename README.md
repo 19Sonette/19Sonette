@@ -2,7 +2,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:62E6BE,36:087F89,70:35236D,100:080F25&amp;section=footer" alt="">
 
 
 <h1>✦ Jessa Mae C. Senobio ✦</h1>
