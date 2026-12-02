@@ -1,62 +1,48 @@
-<!-- GitHub profile README for @19Sonette -->
+<!-- GitHub profile README · @19Sonette -->
 
 <div align="center">
 
-<img width="800" src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Aurora_1.gif" alt="Moving northern lights over Hvolsvöllur, Iceland">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=165&amp;color=0:080F25,30:35236D,64:087F89,100:62E6BE&amp;section=header" alt="">
 
-<sub><a href="https://commons.wikimedia.org/wiki/File:Aurora_1.gif">Aurora by NachoBen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
+<h1>Jessa Mae C. Senobio</h1>
 
-<h1>✦ Jessa Mae C. Senobio ✦</h1>
+<strong>Freelance Web Developer · College IT Instructor</strong>  
+Philippines
 
-<p><strong>Freelance Web Developer · College IT Instructor</strong><br>Based in the Philippines</p>
-
-<img width="660" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=35B8A7&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=48&amp;lines=Building+with+React+and+Tailwind+CSS;Teaching+through+hands-on+projects;Developing+games%2C+web+apps+and+integrations" alt="Building with React and Tailwind CSS, teaching hands-on projects, and developing games, web apps, and integrations">
+<img width="660" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=25B8A9&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=48&amp;lines=Building+with+React+and+Tailwind+CSS;Teaching+through+hands-on+projects;Developing+games%2C+web+apps+and+integrations" alt="Building with React and Tailwind CSS, teaching through hands-on projects, and developing games, web apps, and integrations">
 
 [![GitHub](https://img.shields.io/badge/GitHub-19Sonette-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/19Sonette)
 [![Explore my work](https://img.shields.io/badge/Explore_my_work-087F89?style=for-the-badge&logo=github&logoColor=white)](https://github.com/19Sonette?tab=repositories)
 
 </div>
 
----
+## About Me
 
-## 👋 About Me
-
-I’m **Jessa Mae**, a freelance web developer and college IT instructor. I build responsive web applications with **React** and **Tailwind CSS**, with a focus on accessible interfaces and clear navigation. In class, I guide students through projects in game development, web engineering, server administration, and API integration.
+I build responsive web applications with **React** and **Tailwind CSS**, with an eye for accessible interfaces and clear navigation. As a college IT instructor, I guide students through projects that range from playable games and API integrations to web applications and server configuration.
 
 - **Interests** · Front-end development, UI/UX, game development, and applied machine learning
 - **Currently exploring** · Full-stack development, secure application design, and Azure fundamentals
 - **Open to collaborating on** · Web applications, educational tools, and playable prototypes
 
----
-
-## 🎓 What I Teach
+## What I Teach
 
 <p align="center">
-  <img width="660" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=2400&amp;pause=1400&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=38&amp;lines=Game+Development;Mobile+Game+Development;Advanced+Web+Engineering;System+Administration;Integrative+Programming" alt="Game Development, Mobile Game Development, Advanced Web Engineering, System Administration, and Integrative Programming">
+  <img width="660" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;duration=2400&amp;pause=1400&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=38&amp;lines=Game+Development;Mobile+Game+Development;Advanced+Web+Engineering;System+Administration;Integrative+Programming" alt="Game Development, Mobile Game Development, Advanced Web Engineering, System Administration, and Integrative Programming">
 </p>
 
-| Course | Teaching Stack | What Students Build or Practice |
+| Course | Teaching Stack | Practical Work |
 | :--- | :--- | :--- |
-| 🎮 **Game Development** | C# · Unity | Playable prototypes with player controls, scoring, and collision detection |
-| 📱 **Mobile Game Development** | C# · Unity · Android | Touch controls and mobile game layouts tested across screen sizes |
-| 🌐 **Advanced Web Engineering and Frameworks** | HTML · CSS · JavaScript (ES6+) · Git · GitHub | Responsive, multi-page web applications using JavaScript modules and version control |
-| 🖥️ **System Administration and Maintenance** | Windows Server 2025 · Linux · PowerShell · Active Directory · Group Policy | User accounts, group-based access, file permissions, networking, and policy configuration |
-| 🔗 **Integrative Programming and Technologies** | Python · Requests · HTTP · REST APIs · JSON · VS Code | API integrations that process JSON, read environment variables, and handle failed requests |
+| **Game Development** | C# · Unity | Build playable prototypes with player controls, scoring, and collision detection. |
+| **Mobile Game Development** | C# · Unity · Android | Implement touch controls and test game layouts across screen sizes. |
+| **Advanced Web Engineering and Frameworks** | HTML · CSS · JavaScript (ES6+) · Git · GitHub | Build responsive, multi-page web applications using JavaScript modules and version control. |
+| **System Administration and Maintenance** | Windows Server 2025 · Linux · PowerShell · Active Directory · Group Policy | Configure user accounts, file permissions, network settings, and policies. |
+| **Integrative Programming and Technologies** | Python · Requests · HTTP · REST APIs · JSON · VS Code | Build API integrations that handle JSON, environment variables, and failed requests. |
 
-<details>
-<summary><strong>View sample lab assignments</strong></summary>
+## Skills & Technology
 
-- **Game Development** · Build a playable prototype with a scoring system and a win condition.
-- **Mobile Game Development** · Adapt a game for touch input and test its portrait and landscape layouts.
-- **Advanced Web Engineering** · Develop a responsive website with reusable JavaScript modules and track changes with Git.
-- **System Administration** · Configure group-based permissions and verify access with separate test accounts.
-- **Integrative Programming** · Retrieve JSON from a REST API and handle unsuccessful responses in Python.
-
-</details>
-
----
-
-## 🛠️ Skills & Technology
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&amp;height=78&amp;color=0:101938,45:463478,78:087F89,100:55CDAA&amp;text=Development%20%26%20Teaching%20Stack&amp;fontSize=25&amp;fontColor=FFFFFF&amp;animation=fadeIn" alt="Development and teaching stack">
+</p>
 
 <div align="center">
 
@@ -103,17 +89,13 @@ I’m **Jessa Mae**, a freelance web developer and college IT instructor. I buil
 
 </div>
 
----
-
-## ☁️ Professional Development
+## Professional Development
 
 ![AZ-900 learning focus](https://img.shields.io/badge/Microsoft_Azure_Fundamentals-AZ--900_Learning_Focus-176684?style=for-the-badge)
 
 Cloud concepts, Azure services, security, and governance.
 
----
-
-## 📊 GitHub Highlights
+## GitHub Highlights
 
 <div align="center">
 
@@ -124,17 +106,15 @@ Cloud concepts, Azure services, security, and governance.
 
 </div>
 
----
-
-## 🤝 Let’s Connect
+## Let’s Connect
 
 <div align="center">
 
 [![Find me on GitHub](https://img.shields.io/badge/Find_me_on_GitHub-%4019Sonette-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/19Sonette)
 [![Browse repositories](https://img.shields.io/badge/Browse_repositories-087F89?style=for-the-badge)](https://github.com/19Sonette?tab=repositories)
 
-<img width="440" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=2200&amp;color=35B8A7&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=36&amp;lines=Thanks+for+stopping+by!" alt="Thanks for stopping by">
+<img width="440" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=2200&amp;color=25B8A9&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=36&amp;lines=Thanks+for+stopping+by!;See+you+in+the+repositories." alt="Thanks for stopping by">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:62E6BE,36:087F89,70:35236D,100:080F25&amp;section=footer" alt="">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=115&amp;color=0:62E6BE,36:087F89,70:35236D,100:080F25&amp;section=footer" alt="">
 
 </div>
