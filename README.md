@@ -1,122 +1,128 @@
 <!-- GitHub profile README for 19Sonette -->
 
-<p align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=rect&amp;height=80&amp;color=0:0F172A,55:155E75,100:0D9488&amp;section=header"
-    alt=""
-  >
-</p>
+<div align="center">
 
-<h1 align="center">Jessa Mae C. Senobio</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=155&amp;color=0:0D1117,55:35256B,100:087D87" alt="">
 
-<p align="center">
-  <strong>Freelance Web Developer &nbsp;·&nbsp; College IT Instructor</strong><br>
-  Philippines
-</p>
+<h1>✦ Jessa Mae C. Senobio ✦</h1>
 
-<p align="center">
-  <img
-    width="600"
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=3400&amp;pause=1300&amp;color=0E9486&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=36&amp;lines=Responsive+web+applications;Hands-on+computing+instruction;Game+prototypes+and+API+integrations"
-    alt="Responsive web applications, hands-on computing instruction, game prototypes, and API integrations"
-  >
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=1100&amp;color=53DAD2&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Freelance+Web+Developer;College+IT+Instructor;React+%2B+Tailwind+CSS;Games%2C+Web+Apps+%26+API+Integrations" alt="Freelance Web Developer, College IT Instructor, React and Tailwind CSS, games, web apps, and API integrations">
 
-<p align="center">
-  <a href="https://github.com/19Sonette?tab=repositories">
-    <img
-      src="https://img.shields.io/badge/View_repositories-0F172A?style=flat-square&amp;logo=github&amp;logoColor=white"
-      alt="View my GitHub repositories"
-    >
-  </a>
-  <a href="https://github.com/19Sonette">
-    <img
-      src="https://img.shields.io/badge/%4019Sonette-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white"
-      alt="Find me on GitHub as 19Sonette"
-    >
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-19Sonette-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/19Sonette)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-6D4CC3?style=for-the-badge&logo=github)](https://github.com/19Sonette?tab=repositories)
+![Based in the Philippines](https://img.shields.io/badge/Based_in-Philippines-087D87?style=for-the-badge)
 
-## About
+</div>
 
-I’m a freelance web developer and college IT instructor. I build responsive web applications with **React** and **Tailwind CSS**, with a focus on clear navigation and accessible interfaces. In the classroom, I guide students through hands-on projects in game development, web engineering, systems administration, and application integration.
+---
 
-I’m open to collaborating on **web applications, educational tools, and interactive prototypes**. My interests include front-end architecture, UI/UX, secure application development, and applied machine learning.
+## 👋 About Me
 
-## Teaching
+I’m **Jessa Mae**, a freelance web developer and college IT instructor. I build responsive web applications with **React** and **Tailwind CSS**, with a focus on accessible interfaces and clear navigation. In class, I help students turn computing concepts into playable games, responsive websites, API integrations, and working server configurations.
 
-| Course | Teaching stack | Practical work |
+- **Interests** · Front-end development, UI/UX, game development, and applied machine learning
+- **Currently exploring** · Full-stack development, secure application design, and Azure fundamentals
+- **Open to collaborating on** · Web applications, educational tools, and interactive prototypes
+
+---
+
+## 🎓 What I Teach
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Game+Development;Mobile+Game+Development;Advanced+Web+Engineering;System+Administration;Integrative+Programming" alt="Game Development, Mobile Game Development, Advanced Web Engineering, System Administration, and Integrative Programming">
+
+</div>
+
+| Course | Teaching stack | What students build or practice |
 | :--- | :--- | :--- |
-| **Game Development** | C# · Unity | Build playable prototypes with player controls, collision detection, scoring, and win conditions. |
-| **Mobile Game Development** | C# · Unity · Android | Adapt games for touch input and test layouts across screen sizes. |
-| **Advanced Web Engineering and Frameworks** | HTML · CSS · JavaScript (ES6+) · Git · GitHub | Build responsive, multi-page websites using JavaScript modules and version control. |
-| **System Administration and Maintenance** | Windows Server 2025 · Linux · PowerShell · Active Directory · Group Policy | Configure accounts, groups, permissions, network settings, and policies in lab environments. |
-| **Integrative Programming and Technologies** | Python · Requests · HTTP · REST APIs · JSON · VS Code | Build API integrations that process JSON, read environment variables, and handle failed requests. |
+| 🎮 **Game Development** | C# · Unity | Playable prototypes with player controls, scoring, and collision detection |
+| 📱 **Mobile Game Development** | C# · Unity · Android | Touch controls and game layouts tested across screen sizes |
+| 🌐 **Advanced Web Engineering and Frameworks** | HTML · CSS · JavaScript (ES6+) · Git · GitHub | Responsive, multi-page web applications and version control |
+| 🖥️ **System Administration and Maintenance** | Windows Server 2025 · Linux · PowerShell · Active Directory · Group Policy | User accounts, permissions, networking, and policy configuration |
+| 🔗 **Integrative Programming and Technologies** | Python · Requests · HTTP · REST APIs · JSON · VS Code | API integrations, environment variables, and error handling |
 
-<details>
-<summary><strong>View sample lab assignments</strong></summary>
+---
 
-- **Game development** · Implement a scoring system and a win condition in a playable prototype.
-- **Mobile game development** · Replace keyboard input with touch controls and test portrait and landscape layouts.
-- **Advanced web** · Build a multi-page website with reusable JavaScript modules and a Git commit history.
-- **System administration** · Configure group-based permissions and verify folder access using separate test accounts.
-- **Integrative programming** · Retrieve JSON from an API and handle unsuccessful responses in Python.
+## 🛠️ Skills & Tech Stack
 
-</details>
+<div align="center">
 
-## Skills & Technology
+**Web Development & UI/UX**
 
-| Area | Tools and skills |
-| :--- | :--- |
-| **Web development & UI/UX** | HTML · CSS · JavaScript (ES6+) · React · Tailwind CSS · Responsive design · Adobe Photoshop · Adobe Illustrator |
-| **Game & mobile game development** | C# · Unity · Android · Game prototyping · Touch input · Mobile layout testing |
-| **Systems administration** | Windows Server 2025 · Linux · PowerShell · Active Directory · Group Policy · Account and permissions management |
-| **Programming & API integration** | Python · Java · C# · Requests · HTTP · REST APIs · JSON · Environment variables · Error handling |
-| **Development workflow** | Git · GitHub · Visual Studio Code |
-| **Additional experience** | Applied machine learning · Android Studio training |
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-1457A3?style=for-the-badge)
+![Illustrator](https://img.shields.io/badge/Illustrator-A54B00?style=for-the-badge)
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=js,react,tailwind,cs,unity,windows,linux,powershell,py,java,git,vscode&amp;perline=6&amp;theme=dark"
-    >
-    <img
-      src="https://skillicons.dev/icons?i=js,react,tailwind,cs,unity,windows,linux,powershell,py,java,git,vscode&amp;perline=6&amp;theme=light"
-      alt="JavaScript, React, Tailwind CSS, C#, Unity, Windows, Linux, PowerShell, Python, Java, Git, and Visual Studio Code"
-    >
-  </picture>
-</p>
+**Game & Mobile Development**
 
-## Professional Development
+![C#](https://img.shields.io/badge/C%23-6C3483?style=for-the-badge)
+![Unity](https://img.shields.io/badge/Unity-222C37?style=for-the-badge&logo=unity&logoColor=white)
+![Android](https://img.shields.io/badge/Android-287D58?style=for-the-badge&logo=android&logoColor=white)
+![Android Studio training](https://img.shields.io/badge/Android_Studio-Training-23765A?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-<img
-  src="https://img.shields.io/badge/AZ--900-Learning_focus-0F766E?style=flat-square"
-  alt="AZ-900 learning focus"
->
+**System Administration**
 
-**Microsoft Azure Fundamentals (AZ-900)** · Cloud concepts, Azure services, and Azure management and governance.
+![Windows Server 2025](https://img.shields.io/badge/Windows_Server_2025-0078D4?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-3655A5?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active_Directory-24518A?style=for-the-badge)
+![Group Policy](https://img.shields.io/badge/Group_Policy-455A79?style=for-the-badge)
 
-<!--
-If you have earned the credential, replace the Professional Development section
-with the section below and remove these comment markers. You can link the
-credential name to your verified Microsoft Learn credential URL.
+**Programming, Integration & Data**
 
-## Certifications
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B44722?style=for-the-badge&logo=openjdk&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-406890?style=for-the-badge)
+![HTTP](https://img.shields.io/badge/HTTP-4B5563?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0F766E?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-343B4A?style=for-the-badge&logo=json&logoColor=white)
+![Applied Machine Learning](https://img.shields.io/badge/Applied_Machine_Learning-6246A6?style=for-the-badge)
 
-<img
-  src="https://img.shields.io/badge/Microsoft_Certified-Azure_Fundamentals_(AZ--900)-0078D4?style=flat-square"
-  alt="Microsoft Certified: Azure Fundamentals (AZ-900)"
->
+**Development Workflow**
 
-**Microsoft Certified: Azure Fundamentals (AZ-900)**
--->
+![Git](https://img.shields.io/badge/Git-D9472B?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0877B8?style=for-the-badge)
 
-<p align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=rect&amp;height=24&amp;color=0:0D9488,45:155E75,100:0F172A&amp;section=footer"
-    alt=""
-  >
-</p>
+</div>
+
+---
+
+## ☁️ Professional Development
+
+![Microsoft Azure Fundamentals learning focus](https://img.shields.io/badge/Microsoft_Azure_Fundamentals-AZ--900_Learning_Focus-0078D4?style=for-the-badge)
+
+Cloud computing concepts, Azure services, security, and governance.
+
+---
+
+## 📊 GitHub Highlights
+
+<div align="center">
+
+[![GitHub followers](https://img.shields.io/github/followers/19Sonette?style=for-the-badge&logo=github&label=Followers&color=6D4CC3)](https://github.com/19Sonette?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/19Sonette?style=for-the-badge&logo=github&label=Stars&color=087D87)](https://github.com/19Sonette?tab=repositories)
+
+[![GitHub contribution streak for 19Sonette](https://streak-stats.demolab.com?user=19Sonette&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/19Sonette)
+
+</div>
+
+---
+
+## 🤝 Let’s Connect
+
+<div align="center">
+
+[![Connect on GitHub](https://img.shields.io/badge/Connect_on_GitHub-19Sonette-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/19Sonette)
+[![Browse my work](https://img.shields.io/badge/Browse_my_work-Repositories-087D87?style=for-the-badge&logo=github&logoColor=white)](https://github.com/19Sonette?tab=repositories)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=1600&amp;color=53DAD2&amp;center=true&amp;vCenter=true&amp;width=440&amp;lines=Thanks+for+stopping+by!" alt="Thanks for stopping by">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:087D87,50:35256B,100:0D1117&amp;section=footer" alt="">
+
+</div>
