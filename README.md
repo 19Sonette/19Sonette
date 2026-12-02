@@ -2,7 +2,9 @@
 
 <div align="center">
 
+<img width="800" src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Aurora_1.gif" alt="Moving northern lights over Hvolsvöllur, Iceland">
 
+<sub><a href="https://commons.wikimedia.org/wiki/File:Aurora_1.gif">Aurora by NachoBen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
 
 <h1>✦ Jessa Mae C. Senobio ✦</h1>
 
