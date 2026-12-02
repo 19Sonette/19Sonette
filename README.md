@@ -2,9 +2,8 @@
 
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:62E6BE,36:087F89,70:35236D,100:080F25&amp;section=footer" alt="">
 
-
-<sub><a href="https://commons.wikimedia.org/wiki/File:Aurora_1.gif">Aurora by NachoBen</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
 
 <h1>✦ Jessa Mae C. Senobio ✦</h1>
 
